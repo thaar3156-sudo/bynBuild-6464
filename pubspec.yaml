@@ -1,0 +1,23 @@
+name: iraq_official_news
+description: تطبيق أخبار العراق الرسمية - آخر الأخبار العراقية من المصادر الرسمية المعتمدة فقط بواجهة الزجاج السائل.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.5.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+  http: ^1.2.2
+  xml: ^6.5.0
+  shared_preferences: ^2.3.3
+  url_launcher: ^6.3.1
+
+dev_dependencies:
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
